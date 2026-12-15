@@ -7,18 +7,16 @@ A programming project with NUnit unit testing designed to master core programmin
 - Developed using Notepad++ and the NppExec plugin to run .NET.
 This drastically reduces memory usage on Windows 11 systems with limited available RAM.
 
-<!--
-Important note: Applicable only to Notepad++; to avoid issues before running Execute NppExec Script... (F6),
-select a specific file; for example, `README.md`; to focus on the `csharp` root directory.
-This also tells NppExec which value to assign to `CURRENT_DIRECTORY`,
-which is later used in `cd $(CURRENT_DIRECTORY)`.
-Therefore, to switch `CURRENT_DIRECTORY` to another folder (such as find_the_odd_int),
-you only need to open a single file inside it.
-
-To check, 
-Go to Plugins > NppExec > Execute NppExec Script... or (F6)
-Run `cd $(CURRENT_DIRECTORY)` and see which directory appears in the NppExec Console output.
--->
+> Important note: Applicable only to Notepad++; to avoid issues before running Execute NppExec Script... (F6),
+> select a specific file; for example, `README.md`; to focus on the `csharp` root directory.
+> This also tells NppExec which value to assign to `CURRENT_DIRECTORY`,
+> which is later used in `cd $(CURRENT_DIRECTORY)`.
+> Therefore, to switch `CURRENT_DIRECTORY` to another folder (such as find_the_odd_int),
+> you only need to open a single file inside it.
+> 
+> To check, 
+> Go to Plugins > NppExec > Execute NppExec Script... or (F6)
+> Run `cd $(CURRENT_DIRECTORY)` and see which directory appears in the NppExec Console output.
 
 ### 1. To run a debug file,
 
