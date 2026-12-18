@@ -63,6 +63,7 @@ dotnet new sln -n CSharp --force
 // 2. Add all your test projects to the solution
 dotnet sln add ./convert_string_to_camel_case/convert_string_to_camel_case.csproj
 dotnet sln add ./find_the_odd_int/find_the_odd_int.csproj
+dotnet sln add ./unique_in_order/unique_in_order.csproj
 // add more...
 
 // 3. Run all tests across all added projects

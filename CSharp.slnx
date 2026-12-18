@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="convert_string_to_camel_case/convert_string_to_camel_case.csproj" />
   <Project Path="find_the_odd_int/find_the_odd_int.csproj" />
+  <Project Path="unique_in_order/unique_in_order.csproj" />
 </Solution>
