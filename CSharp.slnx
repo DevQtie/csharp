@@ -1,5 +1,14 @@
 <Solution>
-  <Project Path="convert_string_to_camel_case/convert_string_to_camel_case.csproj" />
-  <Project Path="find_the_odd_int/find_the_odd_int.csproj" />
-  <Project Path="unique_in_order/unique_in_order.csproj" />
+  <Folder Name="/convert_string_to_camel_case/">
+    <Project Path="convert_string_to_camel_case/cstcc.csproj" />
+  </Folder>
+  <Folder Name="/count_characters_in_your_string/">
+    <Project Path="count_characters_in_your_string/cciys.csproj" />
+  </Folder>
+  <Folder Name="/find_the_odd_int/">
+    <Project Path="find_the_odd_int/ftoi.csproj" />
+  </Folder>
+  <Folder Name="/unique_in_order/">
+    <Project Path="unique_in_order/uio.csproj" />
+  </Folder>
 </Solution>
