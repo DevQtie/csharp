@@ -65,6 +65,7 @@ dotnet sln add ./convert_string_to_camel_case/cstcc.csproj
 dotnet sln add ./find_the_odd_int/ftoi.csproj
 dotnet sln add ./unique_in_order/uio.csproj
 dotnet sln add ./count_characters_in_your_string/cciys.csproj
+dotnet sln add ./create_phone_number/cpn.csproj
 // add more...
 
 // 3. Run all tests across all added projects
