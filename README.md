@@ -49,6 +49,7 @@ dotnet test
 - Keep Folder as Workspace open (No need to click/select a specific subfolder) > Plugins > NppExec > Execute NppExec Script... (F6)
 
 Script:
+
 **Recommended:** If a solution file already exists
 
 ```
@@ -62,7 +63,10 @@ cd $(WORKSPACE_ITEM_ROOT)
 dotnet sln CSharp.slnx list
 
 // Add your test exercise to the solution
-dotnet sln CSharp.slnx add ./detect_pangram/dp.csproj
+dotnet sln CSharp.slnx add ./find_the_parity_outlier/ftpo.csproj
+
+// Reinspect what's already registered
+dotnet sln CSharp.slnx list
 
 // Run all tests across all added projects
 dotnet test CSharp.slnx

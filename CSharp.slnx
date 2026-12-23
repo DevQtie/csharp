@@ -14,6 +14,9 @@
   <Folder Name="/find_the_odd_int/">
     <Project Path="find_the_odd_int/ftoi.csproj" />
   </Folder>
+  <Folder Name="/find_the_parity_outlier/">
+    <Project Path="find_the_parity_outlier/ftpo.csproj" />
+  </Folder>
   <Folder Name="/unique_in_order/">
     <Project Path="unique_in_order/uio.csproj" />
   </Folder>
