@@ -8,6 +8,9 @@
   <Folder Name="/create_phone_number/">
     <Project Path="create_phone_number/cpn.csproj" />
   </Folder>
+  <Folder Name="/detect_pangram/">
+    <Project Path="detect_pangram/dp.csproj" />
+  </Folder>
   <Folder Name="/find_the_odd_int/">
     <Project Path="find_the_odd_int/ftoi.csproj" />
   </Folder>

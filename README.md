@@ -49,6 +49,8 @@ dotnet test
 - Keep Folder as Workspace open (No need to click/select a specific subfolder) > Plugins > NppExec > Execute NppExec Script... (F6)
 
 Script:
+**Recommended:** If a solution file already exists
+
 ```
 // Save the current document automatically
 npp_save
@@ -56,11 +58,28 @@ npp_save
 // Change the directory to the workspace root directory
 cd $(WORKSPACE_ITEM_ROOT)
 
-// 1. Create a solution file (if you don't have one),
+// Inspect what's already registered
+dotnet sln CSharp.slnx list
+
+// Add your test exercise to the solution
+dotnet sln CSharp.slnx add ./detect_pangram/dp.csproj
+
+// Run all tests across all added projects
+dotnet test CSharp.slnx
+```
+
+```
+// Save the current document automatically
+npp_save
+
+// Change the directory to the workspace root directory
+cd $(WORKSPACE_ITEM_ROOT)
+
+// Create a solution file (if you don't have one),
 // I decided to use the --force flag to force the file to be recreated.
 dotnet new sln -n CSharp --force
 
-// 2. Add all your test projects to the solution
+// Add all your test projects to the solution
 dotnet sln add ./convert_string_to_camel_case/cstcc.csproj
 dotnet sln add ./find_the_odd_int/ftoi.csproj
 dotnet sln add ./unique_in_order/uio.csproj
@@ -68,7 +87,7 @@ dotnet sln add ./count_characters_in_your_string/cciys.csproj
 dotnet sln add ./create_phone_number/cpn.csproj
 // add more...
 
-// 3. Run all tests across all added projects
+// Run all tests across all added projects
 dotnet test CSharp.slnx
 ```
 
