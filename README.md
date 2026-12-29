@@ -50,7 +50,25 @@ dotnet test
 
 Script:
 
-**Recommended:** If a solution file already exists
+**Recommended:** If a solution file already exists, see scripts 1 and 2, but skip script 3
+
+**1.** Check all existing exercises and test the entire project
+
+```
+// Save the current document automatically
+npp_save
+
+// Change the directory to the workspace root directory
+cd $(WORKSPACE_ITEM_ROOT)
+
+// Inspect what's already registered
+dotnet sln CSharp.slnx list
+
+// Run all tests across all added projects
+dotnet test CSharp.slnx
+```
+
+**2.** Check all existing exercises, add a single new exercise, and then test the entire project
 
 ```
 // Save the current document automatically
@@ -71,6 +89,8 @@ dotnet sln CSharp.slnx list
 // Run all tests across all added projects
 dotnet test CSharp.slnx
 ```
+
+**3.** Check all existing exercises, add multiple new ones, and then test the entire project
 
 ```
 // Save the current document automatically
