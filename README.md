@@ -30,6 +30,9 @@ dotnet run --file debug.cs
 - Keep Folder as Workspace open > Click/Select a specific subfolder (`find_the_odd_int`) > Plugins > NppExec > Execute NppExec Script... (F6)
 
 Script:
+
+**Note:** No need to add the `--filter` option when the unit test is an actual test (i.e., found in `program.cs` and `test.cs`), because either there is no test category or it is already defined in the `.csproj` file (see the `roman_numerals_decoder` exercise for reference).
+
 ```
 // Save the current document automatically
 npp_save
@@ -42,6 +45,22 @@ dotnet build
 
 // Run the single test using .NET
 dotnet test
+```
+
+**Note:** To properly use the script below, add `[Category("{name}")]` under the `[TestFixture]` attribute of each class so that each test class is treated as a unique test set. The `VSTestTestCaseFilter` configuration in the `.csproj` file is defined to target a specific test set when running unit tests for the entire project or without the `--filter` option (see the `roman_numerals_decoder` exercise for reference).
+
+```
+// Save the current document automatically
+npp_save
+
+// Change the directory to the workspace item directory
+cd $(WORKSPACE_ITEM_PATH)
+
+// Run dotnet build (it automatically looks for a .csproj in this folder)
+dotnet build
+
+// Run the single test using .NET
+dotnet test --filter "TestCategory=DebugTest"
 ```
 
 ### 3. To run all unit tests across different sources,

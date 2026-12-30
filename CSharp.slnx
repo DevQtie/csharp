@@ -20,6 +20,9 @@
   <Folder Name="/ip_validation/">
     <Project Path="ip_validation/ipv.csproj" />
   </Folder>
+  <Folder Name="/roman_numerals_decoder/">
+    <Project Path="roman_numerals_decoder/rnd.csproj" />
+  </Folder>
   <Folder Name="/unique_in_order/">
     <Project Path="unique_in_order/uio.csproj" />
   </Folder>
