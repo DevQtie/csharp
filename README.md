@@ -68,7 +68,7 @@ dotnet sln CSharp.slnx list
 dotnet test CSharp.slnx
 ```
 
-**2.** Check all existing exercises, add a single new exercise, and then test the entire project
+**2.** Check all existing exercises, add a single new exercise, check them all again to verify the new addition, and then test the entire project
 
 ```
 // Save the current document automatically
@@ -81,7 +81,7 @@ cd $(WORKSPACE_ITEM_ROOT)
 dotnet sln CSharp.slnx list
 
 // Add your test exercise to the solution
-dotnet sln CSharp.slnx add ./find_the_parity_outlier/ftpo.csproj
+dotnet sln CSharp.slnx add ./ip_validation/ipv.csproj
 
 // Reinspect what's already registered
 dotnet sln CSharp.slnx list
@@ -90,7 +90,7 @@ dotnet sln CSharp.slnx list
 dotnet test CSharp.slnx
 ```
 
-**3.** Check all existing exercises, add multiple new ones, and then test the entire project
+**3.** Force the file to be created (overwriting it if it already exists), add multiple exercises, review them to verify that they were added, and then test the entire project
 
 ```
 // Save the current document automatically
@@ -111,8 +111,12 @@ dotnet sln add ./count_characters_in_your_string/cciys.csproj
 dotnet sln add ./create_phone_number/cpn.csproj
 // add more...
 
+// Inspect what's already registered
+dotnet sln CSharp.slnx list
+
 // Run all tests across all added projects
 dotnet test CSharp.slnx
 ```
 
 > **Note:** Open the NppExec Console, then run the `help` command for more info.
+> Visit [Codewars/DevQt](https://www.codewars.com/users/DevQt) to see the description of each exercise.
