@@ -119,4 +119,4 @@ dotnet test CSharp.slnx
 ```
 
 > **Note:** Open the NppExec Console, then run the `help` command for more info.
-> Visit [Codewars/DevQt](https://www.codewars.com/users/DevQt) to see the description of each exercise.
+> Visit [Codewars: Completed Kata](https://www.codewars.com/users/DevQt/completed) to see the description of each exercise.
