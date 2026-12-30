@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/break_camelcase/">
+    <Project Path="break_camelcase/bcc.csproj" />
+  </Folder>
   <Folder Name="/convert_string_to_camel_case/">
     <Project Path="convert_string_to_camel_case/cstcc.csproj" />
   </Folder>

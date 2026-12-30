@@ -100,7 +100,7 @@ cd $(WORKSPACE_ITEM_ROOT)
 dotnet sln CSharp.slnx list
 
 // Add your test exercise to the solution
-dotnet sln CSharp.slnx add ./ip_validation/ipv.csproj
+dotnet sln CSharp.slnx add ./break_camelcase/bcc.csproj
 
 // Reinspect what's already registered
 dotnet sln CSharp.slnx list
