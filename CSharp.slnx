@@ -20,6 +20,9 @@
   <Folder Name="/find_the_parity_outlier/">
     <Project Path="find_the_parity_outlier/ftpo.csproj" />
   </Folder>
+  <Folder Name="/human_readable_time/">
+    <Project Path="human_readable_time/hrt.csproj" />
+  </Folder>
   <Folder Name="/ip_validation/">
     <Project Path="ip_validation/ipv.csproj" />
   </Folder>
