@@ -100,7 +100,7 @@ cd $(WORKSPACE_ITEM_ROOT)
 dotnet sln CSharp.slnx list
 
 // Add your test exercise to the solution
-dotnet sln CSharp.slnx add ./human_readable_time/hrt.csproj
+dotnet sln CSharp.slnx add ./roman_numerals_helper/rnh.csproj
 
 // Reinspect what's already registered
 dotnet sln CSharp.slnx list
